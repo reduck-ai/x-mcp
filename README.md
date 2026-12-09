@@ -3,7 +3,9 @@
 X's API is pay-per-use and needs a developer app, even to read a post. This X (Twitter) MCP server (Model Context Protocol) lets Claude, ChatGPT or Cursor search tweets, read any account's posts, your mentions and DMs, and post or reply as you, with no API key and no credits.
 
 - Product: Reduck MCP
-- Updated: 2026-10-02
+- Updated: 2026-12-08
+
+Reduck gives Claude or ChatGPT your X account, with no developer app, no API key and no credits.
 
 ![One integration, every website](https://docs.reduck.ai/overview/one-integration-every-website.png)
 
